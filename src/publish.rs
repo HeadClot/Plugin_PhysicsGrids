@@ -66,7 +66,7 @@ pub fn publish(world: &mut World) {
     }
     for (object, frame) in frames {
         set_frame(world, object, Some(frame));
-        if !world.has::<Framed>(object) {
+        if world.get::<Framed>(object).is_none() {
             world.insert(object, Framed);
         }
     }
@@ -79,7 +79,7 @@ pub fn publish(world: &mut World) {
     }
     for (object, side) in sides {
         set_side(world, object, Some(side));
-        if !world.has::<Sided>(object) {
+        if world.get::<Sided>(object).is_none() {
             world.insert(object, Sided);
         }
     }
@@ -151,7 +151,7 @@ mod tests {
         world.get_mut::<PhysicsGridComponent>(grid).unwrap().enabled = false;
         publish(&mut world);
         assert_eq!(frame(&world, ship), None);
-        assert!(!world.has::<Framed>(ship));
+        assert!(world.get::<Framed>(ship).is_none());
     }
 
     /// Physics reads what changed: a frame in which nothing did must not write.
