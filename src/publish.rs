@@ -71,8 +71,9 @@ pub fn publish(world: &mut World) {
         }
     }
 
-    let sides: HashMap<Entity, FrameSide> =
-        wanted(world, |wall: &PhysicsGridWallComponent| Some(wall.frame_side()));
+    let sides: HashMap<Entity, FrameSide> = wanted(world, |wall: &PhysicsGridWallComponent| {
+        Some(wall.frame_side())
+    });
     for object in left::<Sided, _>(world, &sides) {
         set_side(world, object, None);
     }
@@ -85,11 +86,7 @@ pub fn publish(world: &mut World) {
 }
 
 /// Why the grid of `object` cannot work.
-fn problem(
-    world: &World,
-    object: Entity,
-    grids: &HashMap<Entity, MovingFrame>,
-) -> Option<Problem> {
+fn problem(world: &World, object: Entity, grids: &HashMap<Entity, MovingFrame>) -> Option<Problem> {
     let (scale, ..) = world_matrix_of(world, object)?.to_scale_rotation_translation();
     if (scale.abs() - 1.0).abs().max_element() > SCALE_ERROR {
         return Some(Problem::Scaled);
@@ -187,7 +184,10 @@ mod tests {
         publish(&mut world);
         let framed = [large, ship, lift].map(|one| frame(&world, one).is_some());
         assert_eq!(framed, [false, true, false]);
-        let grids = [(large, MovingFrame::default()), (ship, MovingFrame::default())];
+        let grids = [
+            (large, MovingFrame::default()),
+            (ship, MovingFrame::default()),
+        ];
         let grids = HashMap::from(grids);
         assert_eq!(problem(&world, large, &grids), Some(Problem::Scaled));
         assert_eq!(problem(&world, lift, &grids), Some(Problem::Nested));
