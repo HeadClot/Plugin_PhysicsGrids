@@ -1,0 +1,11 @@
+# physics_grids plugin translations - pt-BR
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "A grade física de `%{name}` está desligada: o objeto está redimensionado"
+PhysicsGrids.Problem.ScaledDetail: "O interior de uma grade é simulado em metros, então o objeto dela e todos acima dele precisam ter escala 1. Redimensione as malhas abaixo dela."
+PhysicsGrids.Problem.NestedTitle: "A grade física de `%{name}` está desligada: ela está dentro de outra grade"
+PhysicsGrids.Problem.NestedDetail: "Uma grade dentro de outra ainda não é simulada. O que está nela pertence à grade externa. Tire o objeto dessa grade ou remova uma das duas."
+
+# Property categories (keyed by the English text)
+"Grid": "Grade"
+"Gravity": "Gravidade"

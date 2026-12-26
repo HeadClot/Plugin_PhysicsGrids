@@ -1,0 +1,27 @@
+# The physics grids plugin's rows of the SceneDB closure ledger: its classes.
+# `cargo test -p scene_inventory` checks them. The columns are described in
+# Pulsar-Native's crates/core/scene_inventory/ledger.toml.
+
+# ── Exposed component classes ───────────────────────────────────
+
+[[class]]
+name = "PhysicsGridComponent"
+category = "Physics"
+world_registered = true
+own_gpu_columns = false
+owner = "physics_grids_plugin"
+disposition = "gameplay: published to physics as a moving frame (`physics_api::frame`) by the system pulsar.physics_grids.publish (no GPU data of its own)"
+target_contract = "Plugin_Physics#53"
+test = "plugins/installed/tests/physics_grids.rs"
+status = "verified"
+
+[[class]]
+name = "PhysicsGridWallComponent"
+category = "Physics"
+world_registered = true
+own_gpu_columns = false
+owner = "physics_grids_plugin"
+disposition = "gameplay: the side of a grid its object's colliders are on, published to physics as `FrameSide` by the system pulsar.physics_grids.publish (no GPU data of its own)"
+target_contract = "Plugin_Physics#53"
+test = "plugins/installed/tests/physics_grids.rs"
+status = "verified"

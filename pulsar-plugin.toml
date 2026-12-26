@@ -1,0 +1,21 @@
+# The `pulsar.physics_grids` plugin's descriptor. A project enables or disables
+# it in its Pulsar.toml (`[plugins]`); disabled, its components are absent and
+# what was in a grid is simulated in the world like everything else (see
+# crates/core/pulsar_plugins). Its root crate carries this file
+# (`pulsar_plugins::installed!`).
+id = "pulsar.physics_grids"
+name = "Physics Grids"
+description = "The inside of a ship, a train or a lift, simulated as if it stood still while the ship moves and turns"
+enabled_by_default = true
+provides = [
+    { id = "pulsar.physics_grids.classes", kind = "class", members = ["PhysicsGridComponent", "PhysicsGridWallComponent"], version = 1 },
+]
+requires = [
+    # Moving frames (`physics_api::frame`): the simulation itself is physics'.
+    { id = "pulsar.physics.api" },
+]
+
+# The plugin's root crate (the package in this directory): the one place it
+# registers everything it contributes. A game links it without its `editor`
+# feature; the editor links it with.
+root = "physics_grids_plugin"

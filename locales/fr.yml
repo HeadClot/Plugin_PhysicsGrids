@@ -1,0 +1,11 @@
+# physics_grids plugin translations - fr
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "La grille physique de `%{name}` est désactivée : l’objet est mis à l’échelle"
+PhysicsGrids.Problem.ScaledDetail: "L’intérieur d’une grille est simulé en mètres : son objet et tous ceux au-dessus doivent avoir une échelle de 1. Mettez plutôt à l’échelle les maillages qu’elle contient."
+PhysicsGrids.Problem.NestedTitle: "La grille physique de `%{name}` est désactivée : elle est dans une autre grille"
+PhysicsGrids.Problem.NestedDetail: "Une grille dans une grille n’est pas encore simulée. Ce qu’elle contient appartient à la grille extérieure. Sortez l’objet de cette grille ou supprimez l’une des deux."
+
+# Property categories (keyed by the English text)
+"Grid": "Grille"
+"Gravity": "Gravité"

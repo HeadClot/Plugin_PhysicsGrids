@@ -1,0 +1,11 @@
+# physics_grids plugin translations - en
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "The physics grid of `%{name}` is off: the object is scaled"
+PhysicsGrids.Problem.ScaledDetail: "The inside of a grid is simulated in metres, so its object and all objects above it must have a scale of 1. Scale the meshes below it instead."
+PhysicsGrids.Problem.NestedTitle: "The physics grid of `%{name}` is off: it is inside another grid"
+PhysicsGrids.Problem.NestedDetail: "A grid inside a grid is not simulated yet. What is in it belongs to the outer grid. Move the object out of that grid, or remove one of the two grids."
+
+# Property categories (keyed by the English text)
+"Grid": "Grid"
+"Gravity": "Gravity"

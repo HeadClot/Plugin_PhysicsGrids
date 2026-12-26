@@ -1,0 +1,47 @@
+[package]
+name = "physics_grids_plugin"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "pulsar.physics_grids: the inside of a ship, a train or a lift, simulated as if it stood still while the ship moves and turns"
+
+[features]
+# The plugin as a library of its own, loaded by the editor from plugins/editor:
+# cargo build -p <this package> --release --features dll
+dll = ["editor", "dep:plugin_editor_api", "plugin_editor_api/editor", "plugin_editor_api/shared-dylibs"]
+# The editor's registrations. A game links the root without it.
+editor = ["dep:rust-i18n"]
+
+[dependencies]
+# The plugin library's editor plugin entry point (feature `dll`).
+plugin_editor_api = { workspace = true, optional = true }
+# The plugin's descriptor and its build.
+pulsar_plugins = { workspace = true }
+# Its classes: `#[engine_class]`, `#[world_component]` and the builder's
+# `components()` (class spec, systems).
+engine_class_derive = { workspace = true }
+pulsar_reflection = { workspace = true }
+pulsar_scenedb = { workspace = true }
+pulsar_world_registry = { workspace = true }
+engine_backend = { path = "../../../crates/core/engine_backend", default-features = false }
+# Moving frames, which physics simulates.
+physics_api = { workspace = true }
+# A grid that cannot work says so in the Problems panel.
+pulsar_findings = { workspace = true }
+glam = { workspace = true }
+serde = { workspace = true }
+profiling = { workspace = true }
+tracing = { workspace = true }
+# The editor's text, translated.
+rust-i18n = { workspace = true, optional = true }
+
+[dev-dependencies]
+pulsar_events = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
+
+# Also the plugin as a library of its own (feature `dll`, loaded by the editor).
+[lib]
+crate-type = ["cdylib", "rlib"]

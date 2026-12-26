@@ -1,0 +1,11 @@
+# physics_grids plugin translations - zh-CN
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "`%{name}` 的物理网格已关闭：该对象被缩放"
+PhysicsGrids.Problem.ScaledDetail: "网格内部以米为单位进行模拟，因此其对象及所有上级对象的缩放必须为 1。请改为缩放其下的网格体。"
+PhysicsGrids.Problem.NestedTitle: "`%{name}` 的物理网格已关闭：它位于另一个网格内"
+PhysicsGrids.Problem.NestedDetail: "尚不支持模拟网格中的网格。其中的内容属于外层网格。请将该对象移出外层网格，或删除其中一个网格。"
+
+# Property categories (keyed by the English text)
+"Grid": "网格"
+"Gravity": "重力"

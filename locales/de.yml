@@ -1,0 +1,11 @@
+# physics_grids plugin translations - de
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "Das Physikgitter von `%{name}` ist aus: Das Objekt ist skaliert"
+PhysicsGrids.Problem.ScaledDetail: "Das Innere eines Gitters wird in Metern simuliert, daher müssen sein Objekt und alle Objekte darüber die Skalierung 1 haben. Skalieren Sie stattdessen die Meshes darunter."
+PhysicsGrids.Problem.NestedTitle: "Das Physikgitter von `%{name}` ist aus: Es liegt in einem anderen Gitter"
+PhysicsGrids.Problem.NestedDetail: "Ein Gitter in einem Gitter wird noch nicht simuliert. Was darin ist, gehört zum äußeren Gitter. Verschieben Sie das Objekt aus diesem Gitter heraus oder entfernen Sie eines der beiden Gitter."
+
+# Property categories (keyed by the English text)
+"Grid": "Gitter"
+"Gravity": "Schwerkraft"

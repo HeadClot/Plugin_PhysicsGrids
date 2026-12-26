@@ -1,0 +1,11 @@
+# physics_grids plugin translations - ja
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "`%{name}` の物理グリッドはオフです: オブジェクトが拡大縮小されています"
+PhysicsGrids.Problem.ScaledDetail: "グリッドの内部はメートル単位でシミュレートされるため、そのオブジェクトと上位のすべてのオブジェクトのスケールは 1 でなければなりません。代わりに配下のメッシュを拡大縮小してください。"
+PhysicsGrids.Problem.NestedTitle: "`%{name}` の物理グリッドはオフです: 別のグリッドの中にあります"
+PhysicsGrids.Problem.NestedDetail: "グリッドの中のグリッドはまだシミュレートされません。中にあるものは外側のグリッドに属します。オブジェクトをそのグリッドの外に移すか、どちらかのグリッドを削除してください。"
+
+# Property categories (keyed by the English text)
+"Grid": "グリッド"
+"Gravity": "重力"

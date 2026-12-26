@@ -1,0 +1,11 @@
+# physics_grids plugin translations - es
+
+# What a running level reports
+PhysicsGrids.Problem.ScaledTitle: "La cuadrícula física de `%{name}` está desactivada: el objeto está escalado"
+PhysicsGrids.Problem.ScaledDetail: "El interior de una cuadrícula se simula en metros, así que su objeto y todos los que están por encima deben tener una escala de 1. Escale en su lugar las mallas que contiene."
+PhysicsGrids.Problem.NestedTitle: "La cuadrícula física de `%{name}` está desactivada: está dentro de otra cuadrícula"
+PhysicsGrids.Problem.NestedDetail: "Una cuadrícula dentro de otra aún no se simula. Lo que contiene pertenece a la cuadrícula exterior. Saque el objeto de esa cuadrícula o elimine una de las dos."
+
+# Property categories (keyed by the English text)
+"Grid": "Cuadrícula"
+"Gravity": "Gravedad"
