@@ -3,6 +3,7 @@ name = "physics_grids_plugin"
 version = "0.1.0"
 edition = "2021"
 publish = false
+license = "MPL-2.0"
 description = "pulsar.physics_grids: the inside of a ship, a train or a lift, simulated as if it stood still while the ship moves and turns"
 
 [features]

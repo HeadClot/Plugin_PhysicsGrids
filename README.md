@@ -47,3 +47,7 @@ Queries (`raycast` and the others) meet both, where they are seen in the world.
 | `src/golden_metadata.rs` | the reflected surface against `tests/expected_registry_snapshot.json` |
 
 The tests with physics are Pulsar-Native's `plugins/installed/tests/physics_grids.rs`.
+
+## License
+
+[Mozilla Public License 2.0](LICENSE).
